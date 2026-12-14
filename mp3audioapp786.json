@@ -152,7 +152,7 @@
       "usuario": "edgar",
       "clave": "2dacb621971c19b3463af893854a139674909c80cb53cf6241f01a1f3bf64239",
       "creditos": 0,
-      "deshabilitado": false,
+      "deshabilitado": true,
       "creado": "2026-12-14"
     }
   ]
