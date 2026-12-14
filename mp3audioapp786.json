@@ -105,6 +105,15 @@
       "revendedor": "rev2",
       "creado": "2026-12-14",
       "eliminado": false
+    },
+    {
+      "usuario": "saco",
+      "clave": "53fdfcd4d8f27182526d776a5b6d19b69407068681642f09a1586c201ed4ee02",
+      "expira": "2027-01-13",
+      "paquete": "1 MES TODO",
+      "revendedor": "admin",
+      "creado": "2026-12-14",
+      "eliminado": false
     }
   ]
 }
