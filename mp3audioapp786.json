@@ -13,6 +13,13 @@
       "creditos": 15,
       "bloqueado": false,
       "creado": "2026-12-14"
+    },
+    {
+      "usuario": "marta",
+      "clave": "b4a19022c73b6ec940e9ad46780102727e62069417eea9afd0a114b982aef9b1",
+      "creditos": 20,
+      "bloqueado": false,
+      "creado": "2026-12-14"
     }
   ],
   "usuarios": [
