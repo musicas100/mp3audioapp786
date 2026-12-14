@@ -47,7 +47,7 @@
     {
       "usuario": "jonatan",
       "clave": "24074cb8b429bbe555684d30b8989b2a36905589c077bf2b4d357aeb127a4796",
-      "creditos": 10,
+      "creditos": 9,
       "deshabilitado": false,
       "eliminado": false,
       "creado": "2026-12-14"
@@ -161,6 +161,16 @@
       "revendedor": "marta",
       "creado": "2026-12-14",
       "eliminado": false
+    },
+    {
+      "usuario": "oso",
+      "clave": "2e2e1ea20878e5c5e048df4a31c1f89df9f61745e5ffd4e91c5e6daac362d248",
+      "expira": "2027-01-13",
+      "paquete": "1 MES TODO",
+      "revendedor": "jonatan",
+      "creado": "2026-12-14",
+      "eliminado": false,
+      "deshabilitado": false
     }
   ],
   "administradores": [
