@@ -1,0 +1,12 @@
+{
+  "cuentas": [
+    { "cuenta": "demo", "clave": "1234", "hasta": "2026-12-31", "maxDispositivos": 3 },
+    { "cuenta": "jose", "clave": "jose01", "hasta": "2027-01-15", "maxDispositivos": 3 },
+    { "cuenta": "qwe", "clave": "qwe11", "hasta": "2026-12-02", "maxDispositivos": 3 },
+    { "cuenta": "iver", "clave": "iver01", "hasta": "2027-01-15", "maxDispositivos": 3 },
+    { "cuenta": "qw", "clave": "123q", "hasta": "2027-01-15", "maxDispositivos": 3 },
+    { "cuenta": "Jose", "clave": "jose02", "hasta": "2027-01-16", "maxDispositivos": 3 },
+    { "cuenta": "jose", "clave": "jose03", "hasta": "2027-01-15", "maxDispositivos": 3 },
+    { "cuenta": "admin", "clave": "CAMBIA-ESTO", "maxDispositivos": 3 }
+  ]
+}
