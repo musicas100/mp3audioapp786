@@ -27,6 +27,14 @@
       "creditos": 10,
       "bloqueado": false,
       "creado": "2026-12-14"
+    },
+    {
+      "usuario": "luis",
+      "clave": "a0e1e0f1b694759158d531f860f57f53c0236517e9dfc5afa2b71ab692a49d14",
+      "creditos": 10,
+      "deshabilitado": false,
+      "eliminado": false,
+      "creado": "2026-12-14"
     }
   ],
   "usuarios": [
