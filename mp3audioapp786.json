@@ -20,6 +20,13 @@
       "creditos": 19,
       "bloqueado": false,
       "creado": "2026-12-14"
+    },
+    {
+      "usuario": "fa",
+      "clave": "cdb60c47a0c1e76cb72b2919b619aa2f6d35419125ffc45eb70143825d35402d",
+      "creditos": 10,
+      "bloqueado": false,
+      "creado": "2026-12-14"
     }
   ],
   "usuarios": [
