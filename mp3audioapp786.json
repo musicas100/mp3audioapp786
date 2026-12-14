@@ -17,7 +17,7 @@
     {
       "usuario": "marta",
       "clave": "b4a19022c73b6ec940e9ad46780102727e62069417eea9afd0a114b982aef9b1",
-      "creditos": 20,
+      "creditos": 19,
       "bloqueado": false,
       "creado": "2026-12-14"
     }
@@ -119,6 +119,15 @@
       "expira": "2027-01-13",
       "paquete": "1 MES TODO",
       "revendedor": "admin",
+      "creado": "2026-12-14",
+      "eliminado": false
+    },
+    {
+      "usuario": "coco",
+      "clave": "439f1ae59d55d0acc6b8440ed2a9d8fed3eca57dd41be28eb296d92350228541",
+      "expira": "2027-01-13",
+      "paquete": "1 MES TODO",
+      "revendedor": "marta",
       "creado": "2026-12-14",
       "eliminado": false
     }
