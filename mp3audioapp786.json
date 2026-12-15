@@ -212,12 +212,23 @@
     },
     {
       "usuario": "ruben",
-      "clave": "421b605d8da4114bd8182b644300c4c0de12f57fe604fed8efdd9ec6b63ff04f",
+      "clave": "eeeab2c878e489df3a80970d0e3f7873524dda56483e650e3890076f3a90af23",
       "creditos": 5,
       "revendedor": "marta",
       "deshabilitado": false,
       "eliminado": false,
       "creado": "2026-12-15"
+    }
+  ],
+  "historial_claves": [
+    {
+      "usuario": "ruben",
+      "rol": "socio",
+      "accion": "restablecida",
+      "revendedor": "marta",
+      "por": "marta",
+      "clave_cif": "rgvUmlzVXxJCEfBy.YfOlaKW8R2gxUEE5/FcSYA==.Gwv5fvnUa8C/Jmw=",
+      "fecha": "2026-12-15T05:48:22.475Z"
     }
   ]
 }
