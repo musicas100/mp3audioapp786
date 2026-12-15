@@ -5,7 +5,8 @@
       "clave": "63f912d0893c160a2b83de85bfb3e8ab5253233dc4c86b0b58fe369aa0ad193c",
       "creditos": 20,
       "bloqueado": false,
-      "creado": "2026-12-14"
+      "creado": "2026-12-14",
+      "eliminado": true
     },
     {
       "usuario": "rev2",
