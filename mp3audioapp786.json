@@ -53,6 +53,14 @@
       "deshabilitado": false,
       "eliminado": true,
       "creado": "2026-12-14"
+    },
+    {
+      "usuario": "david",
+      "clave": "28aafc3d687c2bbb1ee623ddf1d7c177778fb04eb973f2fb5492e428fe9bb2ac",
+      "creditos": 10,
+      "deshabilitado": false,
+      "eliminado": false,
+      "creado": "2026-12-15"
     }
   ],
   "usuarios": [
