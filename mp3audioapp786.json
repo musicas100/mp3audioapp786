@@ -223,6 +223,17 @@
       "deshabilitado": false,
       "clave": "074a693a52c9b44393ef2e5931b5d162dfff567f979c706102385176981274eb",
       "clave_cif": "TOZk18qFGAI5MG1Q.uepbTf1b6Fy+uIHIoyjvbg==.8ESyWx316A=="
+    },
+    {
+      "usuario": "saco",
+      "expira": "2027-01-14",
+      "paquete": "1 MES TODO",
+      "revendedor": "ruben",
+      "creado": "2026-12-15",
+      "eliminado": false,
+      "deshabilitado": false,
+      "clave": "dc08c948a6fb8f4f9ead3a02e38118d7aa21dce318b1eeafb5c758690115ce03",
+      "clave_cif": "o7Tyr1e13B4MyMgo.kvRIQWz5Hn7bOPa0RrdXww==.VJfPA3CpGA=="
     }
   ],
   "administradores": [
@@ -252,7 +263,7 @@
     {
       "usuario": "ruben",
       "clave": "421b605d8da4114bd8182b644300c4c0de12f57fe604fed8efdd9ec6b63ff04f",
-      "creditos": 3,
+      "creditos": 2,
       "revendedor": "david",
       "deshabilitado": false,
       "eliminado": true,
@@ -269,6 +280,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "saco",
+      "rol": "cliente",
+      "accion": "creación",
+      "revendedor": "ruben",
+      "por": "ruben",
+      "clave_cif": "selH/TSRSHaU8K1s.mJLo0QYviE2VUapx3pFtPQ==.nEb44IdVqA==",
+      "fecha": "2026-12-15T07:05:06.608Z"
+    },
     {
       "usuario": "david",
       "rol": "revendedor",
