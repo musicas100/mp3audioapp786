@@ -231,6 +231,13 @@
       "creditos": 0,
       "deshabilitado": false,
       "creado": "2026-12-15"
+    },
+    {
+      "usuario": "joel",
+      "clave": "25cd36c9ac39581be19cee781c08e88e6cc2eb996dc1ad20dcea31a20a33bc36",
+      "creditos": 0,
+      "deshabilitado": false,
+      "creado": "2026-12-15"
     }
   ],
   "socios": [
@@ -254,6 +261,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "joel",
+      "rol": "administrador",
+      "accion": "creación",
+      "revendedor": "",
+      "por": "admin10",
+      "clave_cif": "baGMND+Ydra3DyDD.iko6TMqRWCRIH/t7acVLrw==.0jBDun+ZjQ==",
+      "fecha": "2026-12-15T06:36:38.335Z"
+    },
     {
       "usuario": "wili",
       "rol": "cliente",
