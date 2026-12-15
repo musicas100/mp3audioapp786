@@ -19,7 +19,7 @@
     {
       "usuario": "marta",
       "clave": "b4a19022c73b6ec940e9ad46780102727e62069417eea9afd0a114b982aef9b1",
-      "creditos": 19,
+      "creditos": 18,
       "bloqueado": false,
       "creado": "2026-12-14"
     },
@@ -234,6 +234,17 @@
       "deshabilitado": false,
       "clave": "dc08c948a6fb8f4f9ead3a02e38118d7aa21dce318b1eeafb5c758690115ce03",
       "clave_cif": "o7Tyr1e13B4MyMgo.kvRIQWz5Hn7bOPa0RrdXww==.VJfPA3CpGA=="
+    },
+    {
+      "usuario": "rosa",
+      "expira": "2027-01-14",
+      "paquete": "1 MES TODO",
+      "revendedor": "marta",
+      "creado": "2026-12-15",
+      "eliminado": false,
+      "deshabilitado": false,
+      "clave": "05beec17ae4d2d9b97ac897c536566ff35cffcaa398086f5ccda832ab6b38866",
+      "clave_cif": "50D4XH+fZjyjHNsq.480cg7zGfphMUtPTM1tNiQ==.7qrrMaO2"
     }
   ],
   "administradores": [
@@ -280,6 +291,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "rosa",
+      "rol": "cliente",
+      "accion": "creación",
+      "revendedor": "marta",
+      "por": "marta",
+      "clave_cif": "D0tQkIz04gmWZUCs.rR8OmnXyB6VMdik3O6dSvg==.WaptGOKF",
+      "fecha": "2026-12-15T07:11:22.452Z"
+    },
     {
       "usuario": "saco",
       "rol": "cliente",
