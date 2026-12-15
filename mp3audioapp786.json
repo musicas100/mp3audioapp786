@@ -308,9 +308,27 @@
       "deshabilitado": false,
       "eliminado": true,
       "creado": "2026-12-15"
+    },
+    {
+      "usuario": "coco",
+      "clave": "98fa1a77747425940635bd5a9c005237c8c155d9ed744e00e9cc6c6dbab40e9d",
+      "creditos": 5,
+      "revendedor": "david",
+      "deshabilitado": false,
+      "eliminado": false,
+      "creado": "2026-12-15"
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "coco",
+      "rol": "socio",
+      "accion": "creación",
+      "revendedor": "david",
+      "por": "david",
+      "clave_cif": "FBrmxF7qgxjh7Mdz.9FIHGbQWw4i6DMLEDFM9pw==.tRS3XTQEog==",
+      "fecha": "2026-12-15T07:19:44.911Z"
+    },
     {
       "usuario": "coco",
       "rol": "socio",
