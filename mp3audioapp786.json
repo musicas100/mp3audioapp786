@@ -182,6 +182,16 @@
       "creado": "2026-12-14",
       "eliminado": true,
       "deshabilitado": false
+    },
+    {
+      "usuario": "juan",
+      "clave": "538121407d89b9abc09f35e93ebdf99958910d23d9d7044a5d23c7f52769a737",
+      "expira": "2027-01-14",
+      "paquete": "1 MES TODO",
+      "revendedor": "ruben",
+      "creado": "2026-12-15",
+      "eliminado": false,
+      "deshabilitado": false
     }
   ],
   "administradores": [
@@ -204,7 +214,7 @@
     {
       "usuario": "ruben",
       "clave": "421b605d8da4114bd8182b644300c4c0de12f57fe604fed8efdd9ec6b63ff04f",
-      "creditos": 5,
+      "creditos": 4,
       "revendedor": "david",
       "deshabilitado": false,
       "eliminado": true,
