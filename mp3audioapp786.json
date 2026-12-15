@@ -185,13 +185,14 @@
     },
     {
       "usuario": "juan",
-      "clave": "538121407d89b9abc09f35e93ebdf99958910d23d9d7044a5d23c7f52769a737",
+      "clave": "ad8f4a3c43d986fa380f5a7f0a5a08b36005c84c856151ad2d448b55c66ca60c",
       "expira": "2027-01-14",
       "paquete": "1 MES TODO",
       "revendedor": "ruben",
       "creado": "2026-12-15",
       "eliminado": false,
-      "deshabilitado": false
+      "deshabilitado": false,
+      "clave_cif": "1+aPYLJ+tht9u+fd.HjuCsDMznPqocb/TByvwCA==.iNCnvgeOxBbk2g=="
     }
   ],
   "administradores": [
@@ -231,6 +232,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "juan",
+      "rol": "cliente",
+      "accion": "restablecida",
+      "revendedor": "ruben",
+      "por": "ruben",
+      "clave_cif": "4G1FqDNfOZhDqsW1.2VD/sMAJVTjadOUXYvwRRg==.MCJ+t5rRMJyZ+g==",
+      "fecha": "2026-12-15T06:23:53.744Z"
+    },
     {
       "usuario": "ruben",
       "rol": "socio",
