@@ -182,6 +182,13 @@
       "creditos": 0,
       "deshabilitado": false,
       "creado": "2026-12-14"
+    },
+    {
+      "usuario": "admin",
+      "clave": "439f1ae59d55d0acc6b8440ed2a9d8fed3eca57dd41be28eb296d92350228541",
+      "creditos": 0,
+      "deshabilitado": false,
+      "creado": "2026-12-15"
     }
   ]
 }
