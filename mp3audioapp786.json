@@ -51,7 +51,7 @@
       "clave": "24074cb8b429bbe555684d30b8989b2a36905589c077bf2b4d357aeb127a4796",
       "creditos": 9,
       "deshabilitado": false,
-      "eliminado": false,
+      "eliminado": true,
       "creado": "2026-12-14"
     }
   ],
