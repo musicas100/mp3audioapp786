@@ -275,7 +275,7 @@
       "creditos": 5,
       "revendedor": "marta",
       "deshabilitado": false,
-      "eliminado": false,
+      "eliminado": true,
       "creado": "2026-12-15"
     }
   ],
