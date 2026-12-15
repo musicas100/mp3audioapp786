@@ -65,7 +65,7 @@
     },
     {
       "usuario": "david",
-      "clave": "6cc5a8ea86fd2bcebd3f51c13125b9c4e6d2d2a0c463b6523cdc46809b026a9b",
+      "clave": "62e0cac00a415ea898a0418c6f02ac8e4a289299edb0249d30743ac1bc07e4c6",
       "creditos": 10,
       "deshabilitado": false,
       "eliminado": false,
@@ -269,6 +269,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "david",
+      "rol": "revendedor",
+      "accion": "restablecida",
+      "revendedor": "",
+      "por": "joel",
+      "clave_cif": "B32eYy3evL2rVi0B.1AVq8Lf6P0QjTvO9ACnszg==.8+ae/8wMwz155x0=",
+      "fecha": "2026-12-15T06:39:55.279Z"
+    },
     {
       "usuario": "david",
       "rol": "revendedor",
