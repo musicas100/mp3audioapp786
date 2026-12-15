@@ -143,7 +143,7 @@
       "paquete": "1 MES TODO",
       "revendedor": "rev1",
       "creado": "2026-12-14",
-      "eliminado": false
+      "eliminado": true
     },
     {
       "usuario": "juan",
