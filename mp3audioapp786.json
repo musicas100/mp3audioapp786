@@ -12,7 +12,8 @@
       "clave": "e2eb0288e3f9bc507081ad5221a3d46baf9a83a0ffdbef10512cbbeb615f7536",
       "creditos": 15,
       "bloqueado": false,
-      "creado": "2026-12-14"
+      "creado": "2026-12-14",
+      "eliminado": true
     },
     {
       "usuario": "marta",
