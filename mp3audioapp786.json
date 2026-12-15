@@ -198,5 +198,16 @@
       "deshabilitado": false,
       "creado": "2026-12-15"
     }
+  ],
+  "socios": [
+    {
+      "usuario": "ruben",
+      "clave": "421b605d8da4114bd8182b644300c4c0de12f57fe604fed8efdd9ec6b63ff04f",
+      "creditos": 5,
+      "revendedor": "david",
+      "deshabilitado": false,
+      "eliminado": false,
+      "creado": "2026-12-15"
+    }
   ]
 }
