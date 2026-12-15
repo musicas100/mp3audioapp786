@@ -62,6 +62,14 @@
       "deshabilitado": false,
       "eliminado": true,
       "creado": "2026-12-15"
+    },
+    {
+      "usuario": "david",
+      "clave": "6cc5a8ea86fd2bcebd3f51c13125b9c4e6d2d2a0c463b6523cdc46809b026a9b",
+      "creditos": 10,
+      "deshabilitado": false,
+      "eliminado": false,
+      "creado": "2026-12-15"
     }
   ],
   "usuarios": [
@@ -261,6 +269,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "david",
+      "rol": "revendedor",
+      "accion": "creación",
+      "revendedor": "",
+      "por": "joel",
+      "clave_cif": "M49mpcsJHR3haQzZ.kpj39i83kP1zXs5qV+hrxA==.DMY2SG+xDg==",
+      "fecha": "2026-12-15T06:37:45.669Z"
+    },
     {
       "usuario": "joel",
       "rol": "administrador",
