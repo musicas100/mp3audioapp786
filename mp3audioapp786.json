@@ -204,6 +204,17 @@
       "deshabilitado": false,
       "clave": "441783d1fa9024439d6ac5968031f3b4062fb0390fa1a5c7d8c0ba45744e5d5d",
       "clave_cif": "K57hAzGZj9ICwPL4.Uu6wHwAt+6j1sKW33lbnyQ==.Aqxw/Cw="
+    },
+    {
+      "usuario": "wili",
+      "expira": "2027-01-14",
+      "paquete": "1 MES TODO",
+      "revendedor": "admin",
+      "creado": "2026-12-15",
+      "eliminado": false,
+      "deshabilitado": false,
+      "clave": "074a693a52c9b44393ef2e5931b5d162dfff567f979c706102385176981274eb",
+      "clave_cif": "TOZk18qFGAI5MG1Q.uepbTf1b6Fy+uIHIoyjvbg==.8ESyWx316A=="
     }
   ],
   "administradores": [
@@ -243,6 +254,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "wili",
+      "rol": "cliente",
+      "accion": "creación",
+      "revendedor": "admin",
+      "por": "admin10",
+      "clave_cif": "e2sE2N26c6k4M+Dc.+3F4xLNn7ZTPpGp2fmCFKg==.J26bi7GwBQ==",
+      "fecha": "2026-12-15T06:33:38.003Z"
+    },
     {
       "usuario": "jose",
       "rol": "cliente",
