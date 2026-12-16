@@ -267,6 +267,17 @@
       "deshabilitado": false,
       "clave": "132a872993bdd1375b4856b4347edc9664d2214a25e99e1eb96852a2f8dde92c",
       "clave_cif": "DAPS4o3npOoR84Ei.W9s1pmnvb8yOe8gLh3GRxg==.FRwqgCtmrkX4KA=="
+    },
+    {
+      "usuario": "juan123",
+      "expira": "2027-01-15",
+      "paquete": "1 MES TODO",
+      "revendedor": "coca",
+      "creado": "2026-12-16",
+      "eliminado": false,
+      "deshabilitado": false,
+      "clave": "d1e9abb0fdb4893731937979273a1a76c9f6aaf534d1bbc5a5fce8913d020b44",
+      "clave_cif": "xwnowHCdfDQ/PyCK.nXxtLnLhQ8cdEyI63g5O8w==.vffyDpaSgN6H"
     }
   ],
   "administradores": [
@@ -324,6 +335,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "juan123",
+      "rol": "cliente",
+      "accion": "creación",
+      "revendedor": "coca",
+      "por": "coca",
+      "clave_cif": "EuaSF2QFpGz/2JdZ.B4t3aRZk1IUr4Xhw7wwlOw==.CKYpKcXp3O1L",
+      "fecha": "2026-12-16T18:35:03.208Z"
+    },
     {
       "usuario": "juan123",
       "rol": "cliente",
@@ -464,7 +484,7 @@
     {
       "usuario": "coca",
       "clave": "e217314b5ec337e60584db54fc94b2f615e5211db92d806adabc34378bf29455",
-      "creditos": 5,
+      "creditos": 4,
       "socio": "coco",
       "deshabilitado": false,
       "eliminado": false,
