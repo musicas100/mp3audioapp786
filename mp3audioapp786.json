@@ -264,7 +264,7 @@
       "revendedor": "david",
       "creado": "2026-12-15",
       "eliminado": false,
-      "deshabilitado": false,
+      "deshabilitado": true,
       "clave": "47a028f9163c58b3349a2ca9c2027f6c479e21ee2847a51ebd7436ad9892eac9",
       "clave_cif": "FIZ8mQl7d4Y2SaJz.sIuZLm+pcD93j5WsM4cuYA==.J1vCywBNmH4="
     }
