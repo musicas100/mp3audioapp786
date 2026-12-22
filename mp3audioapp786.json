@@ -253,7 +253,7 @@
       "revendedor": "marta",
       "creado": "2026-12-15",
       "eliminado": false,
-      "deshabilitado": false,
+      "deshabilitado": true,
       "clave": "d226176afaef30cb4bfef96f6e7d37d2f481ebecea181846a81000ea13493f9a",
       "clave_cif": "5dNLqvhQAXNB/tRJ.lalnN7bdOIjNOKuKxT85FA==.HvaJKOk="
     },
