@@ -286,7 +286,7 @@
       "revendedor": "coca",
       "creado": "2026-12-16",
       "eliminado": false,
-      "deshabilitado": false,
+      "deshabilitado": true,
       "clave": "cab693da0a0a0bc380908417c8d7dddf129ba1ecac74a890a6cb880249c8f05e",
       "clave_cif": "wmHHwICt88EF6zYr.gwz6o3Ipo3eU6y0i+K+XFQ==.MIAF38uNTg=="
     }
