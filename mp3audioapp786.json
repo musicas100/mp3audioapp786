@@ -220,7 +220,7 @@
       "revendedor": "admin",
       "creado": "2026-12-15",
       "eliminado": false,
-      "deshabilitado": false,
+      "deshabilitado": true,
       "clave": "074a693a52c9b44393ef2e5931b5d162dfff567f979c706102385176981274eb",
       "clave_cif": "TOZk18qFGAI5MG1Q.uepbTf1b6Fy+uIHIoyjvbg==.8ESyWx316A=="
     },
