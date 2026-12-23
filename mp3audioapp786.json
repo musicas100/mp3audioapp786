@@ -289,6 +289,17 @@
       "deshabilitado": false,
       "clave": "cab693da0a0a0bc380908417c8d7dddf129ba1ecac74a890a6cb880249c8f05e",
       "clave_cif": "wmHHwICt88EF6zYr.gwz6o3Ipo3eU6y0i+K+XFQ==.MIAF38uNTg=="
+    },
+    {
+      "usuario": "jose",
+      "expira": "2027-01-22",
+      "paquete": "1 MES TODO",
+      "revendedor": "coca",
+      "creado": "2026-12-23",
+      "eliminado": false,
+      "deshabilitado": false,
+      "clave": "fda9f59f10b167dd8f57af80f938c3c13eae3be9a650149709e5abdde6885423",
+      "clave_cif": "lMVsVXIpAeeTBKhO.qzwQtbvZ+gfW4crigEtIOg==.njVO39QnPQ=="
     }
   ],
   "administradores": [
@@ -346,6 +357,15 @@
     }
   ],
   "historial_claves": [
+    {
+      "usuario": "jose",
+      "rol": "cliente",
+      "accion": "creación",
+      "revendedor": "coca",
+      "por": "coca",
+      "clave_cif": "6fCmzXwS5rqMhW43.E/4oO+4mqF3ejX+/0E7Abw==.V+I8Ykiv7g==",
+      "fecha": "2026-12-23T03:18:47.729Z"
+    },
     {
       "usuario": "juan",
       "rol": "cliente",
@@ -504,7 +524,7 @@
     {
       "usuario": "coca",
       "clave": "e217314b5ec337e60584db54fc94b2f615e5211db92d806adabc34378bf29455",
-      "creditos": 3,
+      "creditos": 2,
       "socio": "coco",
       "deshabilitado": false,
       "eliminado": false,
